@@ -1,4 +1,4 @@
-"""The Polymarket integration."""
+"""The Polymarket integration."""  # noqa: CPY001
 
 from __future__ import annotations
 

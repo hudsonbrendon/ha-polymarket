@@ -1,4 +1,4 @@
-"""DataUpdateCoordinator for the Polymarket integration."""
+"""DataUpdateCoordinator for the Polymarket integration."""  # noqa: CPY001
 
 from __future__ import annotations
 

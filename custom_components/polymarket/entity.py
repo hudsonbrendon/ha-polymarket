@@ -1,4 +1,4 @@
-"""Base entities for the Polymarket integration."""
+"""Base entities for the Polymarket integration."""  # noqa: CPY001
 
 from __future__ import annotations
 

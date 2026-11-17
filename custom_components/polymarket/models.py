@@ -5,7 +5,7 @@ This module imports nothing from Home Assistant or aiohttp so it can be
 unit-tested in isolation. All parsers are defensive: the Gamma API returns
 some list fields as JSON-encoded strings and some numerics as strings, and
 keys may be absent.
-"""
+"""  # noqa: CPY001
 
 from __future__ import annotations
 

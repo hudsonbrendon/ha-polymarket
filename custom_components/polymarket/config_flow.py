@@ -1,4 +1,4 @@
-"""Config and options flow for the Polymarket integration."""
+"""Config and options flow for the Polymarket integration."""  # noqa: CPY001
 
 from __future__ import annotations
 

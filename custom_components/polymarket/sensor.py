@@ -1,4 +1,4 @@
-"""Sensor platform for the Polymarket integration."""
+"""Sensor platform for the Polymarket integration."""  # noqa: CPY001
 
 from __future__ import annotations
 

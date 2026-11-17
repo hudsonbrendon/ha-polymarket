@@ -1,4 +1,4 @@
-"""Async client for Polymarket's public Gamma, CLOB, and Data APIs."""
+"""Async client for Polymarket's public Gamma, CLOB, and Data APIs."""  # noqa: CPY001
 
 from __future__ import annotations
 

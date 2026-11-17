@@ -1,4 +1,4 @@
-"""Runtime data structures for the Polymarket integration."""
+"""Runtime data structures for the Polymarket integration."""  # noqa: CPY001
 
 from __future__ import annotations
 

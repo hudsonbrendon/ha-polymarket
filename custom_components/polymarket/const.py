@@ -1,4 +1,4 @@
-"""Constants for the Polymarket integration."""
+"""Constants for the Polymarket integration."""  # noqa: CPY001
 
 from logging import Logger, getLogger
 
